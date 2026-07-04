@@ -30,17 +30,4 @@
         android:ellipsize="end"
         android:singleLine="true"
         android:fontVariationSettings="'ROND' 100, 'wght' 500" />
-
-    <TextView
-        android:id="@+id/widget_app_text"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="No app linked"
-        android:textColor="@color/widget_accent"
-        android:textSize="12sp"
-        android:fontFamily="google-sans-flex"
-        android:layout_marginTop="6dp"
-        android:ellipsize="end"
-        android:fontVariationSettings="'ROND' 100"
-        android:singleLine="true" />
 </LinearLayout>

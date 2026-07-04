@@ -64,7 +64,6 @@ class ValtrackWidgetProvider : AppWidgetProvider() {
                 val formattedAmount = String.format(Locale.getDefault(), "%.2f", absValue)
                 val prefix = if (trackedValue.currentValue < 0) "-" else ""
                 views.setTextViewText(R.id.widget_value_text, "$prefix$symbol$formattedAmount")
-                views.setTextViewText(R.id.widget_app_text, trackedValue.targetAppName)
 
                 val actionIntent = Intent(context, Class.forName("com.example.valtrack.MainActivity")).apply {
                     putExtra("extra_value_id", trackedValue.id)
@@ -82,7 +81,6 @@ class ValtrackWidgetProvider : AppWidgetProvider() {
             } else {
                 views.setTextViewText(R.id.widget_title_text, "Valtrack")
                 views.setTextViewText(R.id.widget_value_text, "Select card...")
-                views.setTextViewText(R.id.widget_app_text, "Tap to configure")
 
                 val configIntent = Intent(context, WidgetConfigActivity::class.java).apply {
                     putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, appWidgetId)
